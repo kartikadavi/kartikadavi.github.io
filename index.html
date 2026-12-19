@@ -52,7 +52,7 @@
     <a class="featured-card" href="#bucket-rigor"><p class="featured-num">01 &middot; Vendor governance</p><h4>The half-million hiding in the records</h4><p>Invoice-vs-billing reconciliation across 10+ vendors; 45-day grace-period leak; monthly dashboards as the control.</p><p class="featured-metric"><strong>~$500K recovered.</strong></p></a>
     <a class="featured-card" href="#bucket-savings"><p class="featured-num">02 &middot; Cost optimization</p><h4>The terminations that never terminated</h4><p>A separate wireless-operations leak from case 01 &mdash; service termination failures, fixed in system workflows with Engineering.</p><p class="featured-metric"><strong>$17K/week &mdash; ~$884K/year run rate.</strong></p></a>
     <a class="featured-card" href="#bucket-savings"><p class="featured-num">03 &middot; Service operations</p><h4>The 3-hour modem swap</h4><p>Questioned the activation steps themselves and redesigned them out.</p><p class="featured-metric"><strong>3 hours &rarr; 10 minutes.</strong></p></a>
-    <a class="featured-card" href="#bucket-cx"><p class="featured-num">04 &middot; Cost per contact</p><h4>The bill nobody could read</h4><p>Gemini analysis of 10K transcripts; AWS text-to-speech explainer (the tool is not AI; the audit was).</p><p class="featured-metric"><strong>15% billing calls deflected &mdash; ~$936K/year.</strong></p></a>
+    <a class="featured-card" href="#bucket-cx"><p class="featured-num">04 &middot; Cost per contact</p><h4>The billing confusion</h4><p>Gemini analysis of 10K transcripts; AWS text-to-speech explainer (the tool is not AI; the audit was).</p><p class="featured-metric"><strong>15% billing calls deflected &mdash; ~$936K/year.</strong></p></a>
   </div>
 </section>
 
@@ -193,7 +193,7 @@
       <span class="tag">VOC programs</span><span class="tag">CSAT tracking via Qualtrics</span><span class="tag">Journey mapping</span><span class="tag">Mixpanel behavioral analysis</span><span class="tag">Survey design</span>
     </div>
     <div class="project">
-      <h4>The bill nobody could read</h4>
+      <h4>The billing confusion</h4>
       <p>Billing calls were our most expensive kind of confusion. Gemini analysis of 10K customer transcripts found repeating confusion patterns no FAQ would fix. I evaluated multiple vendors and chose AWS text-to-speech over heavier builds &mdash; the transcripts said customers needed clarity, not conversation &mdash; then iterated the explainer against measured behavior and qual feedback.</p>
       <p class="outcome"><strong>15% of billing calls deflected &mdash; ~9,750 calls a month eliminated at ~$8 a call, ~$936K a year.</strong></p>
     </div>
@@ -229,18 +229,18 @@
         <div class="j-phase">
           <p class="j-phase-name"><span class="j-stage">Before</span>1 &middot; The bill lands</p>
           <div class="j-lane"><p class="j-lane-label">Customer does</p><p>Opens the monthly bill, scans straight for the total.</p></div>
-          <div class="j-lane"><p class="j-lane-label">Pain point</p><p>Line items read like internal billing codes, not things they bought. <span class="j-ev">transcript theme</span></p></div>
+          <div class="j-lane"><p class="j-lane-label">Pain point</p><p>Some line items and charges were confusing enough that customers called to ask what they meant. <span class="j-ev">transcript theme</span></p></div>
           <div class="j-lane j-metric"><p class="j-lane-label">Metric</p><p>500K+ customers billed monthly</p></div>
         </div>
         <div class="j-phase">
-          <p class="j-phase-name"><span class="j-stage">Before</span>2 &middot; Tries to decode it</p>
+          <p class="j-phase-name"><span class="j-stage">Before</span>2 &middot; Tries to make sense of it</p>
           <div class="j-lane"><p class="j-lane-label">Customer does</p><p>Hunts the FAQ, re-reads the same three lines.</p></div>
-          <div class="j-lane"><p class="j-lane-label">Pain point</p><p>The same confusion patterns repeat across ~10,000 transcripts &mdash; it&rsquo;s the bill, not the customer. <span class="j-ev">10K transcripts &middot; Gemini NLP</span></p></div>
+          <div class="j-lane"><p class="j-lane-label">Pain point</p><p>The same confusion patterns repeat across ~10,000 transcripts &mdash; the confusion was in how charges were presented, not the customer. <span class="j-ev">10K transcripts &middot; Gemini NLP</span></p></div>
           <div class="j-lane j-metric"><p class="j-lane-label">Metric</p><p>Billing = highest call volume</p></div>
         </div>
         <div class="j-phase">
           <p class="j-phase-name"><span class="j-stage">Before</span>3 &middot; Calls support</p>
-          <div class="j-lane"><p class="j-lane-label">Customer does</p><p>Joins the queue to ask a human what the bill means.</p></div>
+          <div class="j-lane"><p class="j-lane-label">Customer does</p><p>Joins the queue to ask a human to explain the charges.</p></div>
           <div class="j-lane"><p class="j-lane-label">Pain point</p><p>Every confused bill becomes a support call and a frustrated customer. <span class="j-ev">ops call data</span></p></div>
           <div class="j-lane j-metric"><p class="j-lane-label">Metric</p><p>~9,750 billing calls eliminated / month</p></div>
         </div>
