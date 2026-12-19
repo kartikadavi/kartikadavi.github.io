@@ -10,7 +10,7 @@ const observer = new IntersectionObserver((entries) => {
       observer.unobserve(entry.target);
     }
   });
-}, { threshold: 0.12 });
+}, { threshold: 0, rootMargin: "0px 0px -5% 0px" });
 
 document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
 
@@ -18,7 +18,7 @@ document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
 // (e.g. anchor jumps straight to a deep section like #bucket-ai).
 setTimeout(() => {
   document.querySelectorAll('.reveal:not(.visible)').forEach((el) => el.classList.add('visible'));
-}, 2000);
+}, 800);
 
 // Animate before/after bars when they scroll into view
 const barObserver = new IntersectionObserver((entries) => {
